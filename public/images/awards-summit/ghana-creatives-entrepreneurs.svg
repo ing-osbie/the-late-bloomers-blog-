@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Ghana Creatives &amp; Entrepreneurs Awards</title>
+  <rect width="600" height="600" fill="#fff"/>
+  <path d="M195 183l-15 28 8 40-12 25 9 39-11 26 6 31-16 34 14 38 36 17 20-8" fill="none" stroke="#c69d22" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="228" y="283" fill="#080808" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="1">GHANA</text>
+  <text x="228" y="344" fill="#080808" font-family="Arial,sans-serif" font-size="39" font-weight="800">CREATIVES &amp;</text>
+  <text x="228" y="395" fill="#080808" font-family="Arial,sans-serif" font-size="34" font-weight="800">ENTREPRENEURS</text>
+  <text x="228" y="446" fill="#080808" font-family="Arial,sans-serif" font-size="42" font-weight="800">AWARDS</text>
+</svg>

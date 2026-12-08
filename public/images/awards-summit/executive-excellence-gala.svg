@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Executive Excellence Gala</title>
+  <rect width="600" height="600" fill="#000"/>
+  <g fill="#fff">
+    <path d="M135 207h178v38H171v18h142v37H171v18h142v38H135z"/>
+    <path d="M333 207h132v38H333zM333 263h132v37H333zM333 318h132v38H333z"/>
+    <path d="M126 383h348v34H126z"/>
+  </g>
+  <text x="300" y="407" text-anchor="middle" fill="#000" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing=".2">EXECUTIVE EXCELLENCE GALA</text>
+</svg>
